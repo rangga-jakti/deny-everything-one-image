@@ -4,14 +4,15 @@
 [![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/rangga-jakti/deny-everything-one-image/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/leaderboard)
 [![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/rangga-jakti/deny-everything-one-image/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 
-One editorial cartoon of a golden retriever denying everything.
+A single editorial cartoon about a golden retriever that admits to
+nothing.
 
-The dog sits bolt upright in the crater of a sofa cushion that has well
-and truly exploded: torn fabric, springs poking out, white stuffing
-drifting everywhere. The fluff behind its head forms a saint's halo,
-chin raised, eyes glancing sideways, one front paw pressed proudly to
-its chest with unshakeable calm. A tuft of stuffing sits on its head,
-ignored. Nothing happened, obviously.
+The dog sits upright and serene in the crater of a sofa cushion that
+has exploded around it, springs poking out and white stuffing drifting
+through the air. The fluff behind its head forms a saint's halo. Chin
+raised, eyes glancing sideways, one front paw pressed proudly to its
+chest, it radiates innocence. A tuft of stuffing rests on its head and
+goes entirely ignored. Clearly, nothing happened here.
 
 ## Run
 
@@ -19,7 +20,8 @@ ignored. Nothing happened, obviously.
 python3 main.py
 ```
 
-Writes the picture to `/output/entry.png` (override the folder with
-`MAKEFUN_OUTPUT_DIR`). The image is 1024 by 1024 pixels, well under the
-1 MiB cap, and the program asserts that before it finishes. Standard
-library only, nothing to install.
+This copies the bundled 1024 by 1024 cartoon to `/output/entry.png`.
+Set `MAKEFUN_OUTPUT_DIR` to choose a different output folder; the
+folder is created if needed. The script checks that the image is a
+JPEG within the 1 MiB limit before finishing, and prints the output
+path with its size. Python standard library only, nothing to install.
