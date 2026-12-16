@@ -8,9 +8,10 @@ One editorial cartoon of a golden retriever denying everything.
 
 The dog sits bolt upright in the crater of a sofa cushion that has well
 and truly exploded: torn fabric, springs poking out, white stuffing
-drifting everywhere. The fluff behind its head forms a saint's halo and
-its front paws press together in innocent prayer, chin raised, eyes
-glancing sideways with unshakeable calm. Nothing happened, obviously.
+drifting everywhere. The fluff behind its head forms a saint's halo,
+chin raised, eyes glancing sideways, one front paw pressed proudly to
+its chest with unshakeable calm. A tuft of stuffing sits on its head,
+ignored. Nothing happened, obviously.
 
 ## Run
 

@@ -3,8 +3,9 @@
 
 One editorial cartoon: the dog sits bolt upright in the crater of a burst
 sofa cushion, springs out, white stuffing everywhere, and the fluff behind
-its head forms a saint's halo while its front paws press together in
-innocent prayer. Nothing happened, obviously.
+its head forms a saint's halo. Chin lifted, eyes glancing sideways, one
+front paw pressed proudly to its chest: not me, obviously. A tuft of
+stuffing sits on its head, ignored.
 
 The program writes the 1024x1024 picture to /output/entry.png (override
 the folder with MAKEFUN_OUTPUT_DIR), standard library only.
