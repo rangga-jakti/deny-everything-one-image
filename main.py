@@ -23,10 +23,16 @@ ONE_MIB = 1024 * 1024
 
 def check_jpeg(path):
     """Assert that path holds a JPEG no larger than one mebibyte."""
+    assert path.is_file(), f"{path} is missing, expected the bundled cartoon.jpg"
     data = path.read_bytes()
-    assert data[:2] == b"\xff\xd8", f"{path} does not start like a JPEG"
-    assert data[-2:] == b"\xff\xd9", f"{path} does not end like a JPEG"
-    assert len(data) <= ONE_MIB, f"{path} is {len(data)} bytes, over 1 MiB"
+    assert len(data) >= 4, f"{path} is only {len(data)} bytes, too small to be a JPEG"
+    assert data[:2] == b"\xff\xd8", (
+        f"{path} does not start like a JPEG (first bytes: {data[:2].hex()})"
+    )
+    assert data[-2:] == b"\xff\xd9", (
+        f"{path} does not end like a JPEG (last bytes: {data[-2:].hex()})"
+    )
+    assert len(data) <= ONE_MIB, f"{path} is {len(data)} bytes, over 1 MiB ({ONE_MIB})"
     return len(data)
 
 
